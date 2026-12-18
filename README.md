@@ -1,4 +1,4 @@
-# Podcast Generator
+# personal-news-podcast
 
 Personalized news podcasts on a schedule. Pick what you care about, get an episode delivered when you want it.
 
@@ -48,7 +48,7 @@ Postgres 16 stores users, preferences, podcasts, segments, and an append-only `e
 ## Project layout
 
 ```
-podcast-generator/
+personal-news-podcast/
 ├── packages/pipeline/       # Core logic: fetch → rank → script → TTS → stitch
 │   └── pipeline/
 │       ├── fetch.py         # RSS + NewsAPI + Firecrawl orchestrator
